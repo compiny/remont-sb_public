@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://remont-sb.ru/#organization",
+      "name": "РемонтСБ",
+      "url": "https://remont-sb.ru/",
+      "email": "info@remont-sb.ru",
+      "telephone": "+79000000000",
+      "description": "Сервисный центр систем безопасности в Москве: ремонт видеонаблюдения, СКУД и турникетов. Канонический сайт — https://remont-sb.ru/.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Примерная, д. 1, офис 10",
+        "addressLocality": "Москва",
+        "addressCountry": "RU"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Москва"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Московская область"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Услуги РемонтСБ",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ремонт систем видеонаблюдения",
+              "url": "https://remont-sb.ru/uslugi/remont-videonablyudeniya"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ремонт СКУД",
+              "url": "https://remont-sb.ru/uslugi/remont-skud"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ремонт турникетов",
+              "url": "https://remont-sb.ru/uslugi/remont-turniketov"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
